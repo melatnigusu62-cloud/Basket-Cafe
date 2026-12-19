@@ -1,0 +1,27 @@
+.visit-feature{position:relative;overflow:hidden;background:#f5eadb;color:#2b1b12;padding:clamp(40px,6vw,90px) 0}
+.visit-layout{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:clamp(25px,7vw,100px)}
+.visit-kicker{display:flex;align-items:center;gap:10px;font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.18em;color:#9a4b23;margin:0 0 16px}
+.visit-kicker span{width:32px;height:2px;background:#aa5827}
+.visit-copy h2{font-size:clamp(48px,5.5vw,85px);line-height:.95;margin:0 0 18px}
+.visit-copy h2 em{color:#a95022}
+.visit-copy>p:not(.visit-kicker){color:#705746;max-width:460px;margin:0 0 23px;font:400 16px/1.6 var(--sans)}
+.visit-directions{display:inline-flex;align-items:center;gap:12px;background:#2b1b12;color:#fff0dd;border-radius:7px;padding:12px 19px;font-weight:700}
+.visit-directions:hover{background:#51301c}
+.visit-card{position:relative;overflow:hidden;background:radial-gradient(ellipse at top right,#614127,#28180e 65%);color:#fff0dd;border:1px solid #a66d41;border-radius:14px;padding:clamp(23px,3vw,45px);box-shadow:0 12px 30px #50301a25}
+.visit-card-top{display:flex;align-items:center;gap:10px;color:#f4a45f;font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.16em}
+.visit-card-top svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.visit-card h3{font:600 clamp(35px,3.5vw,55px)/1.1 var(--serif);margin:16px 0 3px}
+.visit-card p{color:#dfc6ae;margin:0}
+.visit-card-line{height:1px;background:#aa734c66;margin:22px 0 14px}
+.visit-card a{color:#ffac63;font-size:14px;font-weight:600}
+.visit-card a:hover{text-decoration:underline}
+@media(max-width:700px){.visit-layout{grid-template-columns:1fr}.visit-copy h2{font-size:48px}}
+
+.visit-contacts{margin-top:35px;border-top:1px solid #cdb49c;padding-top:22px}
+.visit-contacts h3{font:600 34px/1.1 var(--serif);margin:0 0 5px}
+.visit-contacts>p{color:#705746;font-size:14px;margin:0 0 15px}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}
+.contact-tile{display:flex;flex-direction:column;gap:3px;padding:13px;background:#fff5e8;border:1px solid #d8bea5;border-radius:8px;overflow-wrap:anywhere}
+.contact-tile strong{color:#75401f}
+.contact-tile span,.contact-tile a{font-size:13px}
+.contact-tile small{color:#80634e;font-size:11px}

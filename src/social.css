@@ -1,0 +1,7 @@
+.social-links{display:flex;flex-wrap:wrap;gap:12px}
+.social-link{display:inline-flex;align-items:center;gap:10px;border-radius:12px;padding:12px 17px;color:white;font:700 15px var(--sans);transition:transform .15s}
+.social-link:hover{transform:translateY(-3px)}
+.social-link svg{width:26px;height:26px}
+.social-tiktok{background:#171717}
+.social-instagram{background:linear-gradient(120deg,#8636a7,#c13564,#b95524)}
+.social-telegram{background:#167ca8}

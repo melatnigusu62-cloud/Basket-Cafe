@@ -1,0 +1,25 @@
+.identity-story{background:radial-gradient(ellipse at 85% 5%,#48301f,#21150e 48%,#180f0a 100%);color:#f9e9d7;padding:72px 0 65px;overflow:hidden}
+.story-overline{display:flex;align-items:center;gap:13px;color:#f5a158;text-transform:uppercase;letter-spacing:.19em;font:700 12px var(--sans);margin-bottom:35px}
+.story-overline span{width:28px;height:2px;background:#e9883c}
+.story-overline span:last-child{width:65px;opacity:.45}
+.identity-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,6vw,90px)}
+.story-kicker{color:#e7ac75;text-transform:uppercase;letter-spacing:.15em;font:600 11px var(--sans);margin:0 0 12px}
+.identity-copy h2{font-size:clamp(48px,5.5vw,86px);line-height:.94;margin:0 0 23px}
+.identity-copy h2 em{color:#f39143}
+.identity-copy>p:not(.story-kicker){color:#d9c4b0;max-width:510px;font-size:16px;line-height:1.65;margin:0 0 14px}
+.story-link{display:inline-flex;align-items:center;gap:9px;color:#ff9e4c;font-weight:700;font-size:15px;margin-top:8px}
+.story-link:hover{text-decoration:underline}
+.identity-art{position:relative;padding:0 0 22px 17px}
+.identity-photo{height:clamp(250px,27vw,420px);overflow:hidden;border-radius:110px 12px 12px 12px;border:1px solid #bc784c}
+.identity-photo img{width:100%;height:100%;object-fit:cover}
+.identity-seal{position:absolute;left:-18px;bottom:0;width:95px;height:105px;background:#21130c;border:2px solid #d58c4e;border-radius:13px;box-shadow:0 8px 25px #140a06aa;overflow:hidden}
+.identity-seal img{width:100%;height:100%;object-fit:contain}
+.identity-caption{position:absolute;bottom:0;right:0;color:#b89c83;font:500 10px var(--sans)}
+.story-mantra{margin-top:50px;border-top:1px solid #91633d77;padding-top:22px}
+.story-mantra>p{color:#e9a667;font:700 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;margin:0 0 16px}
+.mantra-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.mantra-item{background:#ffffff08;border:1px solid #b57a4945;border-radius:9px;padding:16px}
+.mantra-item span{color:#e89954;font:600 11px var(--sans);letter-spacing:.12em}
+.mantra-item h3{font:600 34px/1 var(--serif);margin:7px 0;color:#fff0dd}
+.mantra-item p{font:400 13px/1.5 var(--sans);color:#ceb7a0;margin:0}
+@media(max-width:750px){.identity-story{padding:40px 0}.identity-grid{grid-template-columns:1fr;gap:24px}.identity-art{padding-left:17px}.identity-photo{height:240px}.identity-seal{width:72px;height:80px;left:0}.mantra-grid{grid-template-columns:1fr 1fr}.story-mantra{margin-top:28px}.story-overline{margin-bottom:20px}}
